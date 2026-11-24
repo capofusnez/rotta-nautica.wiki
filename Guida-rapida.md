@@ -1,44 +1,56 @@
 # Guida rapida
 
-## 1. Apri e installa l'app
+## 1. Installa l'app
 
-Apri **[[l'app](https://capofusnez.github.io/rotta-nautica/)](https://capofusnez.github.io/rotta-nautica/)** con il telefono.
+- **Android:** scarica `rotta-nautica.apk` dall'[ultima release](https://github.com/capofusnez/rotta-nautica/releases/latest) e aprilo. Se il telefono lo chiede, consenti l'installazione da questa fonte. Le versioni nuove si installano sopra le vecchie senza perdere i dati.
+- **Dal browser:** apri [l'app](https://capofusnez.github.io/rotta-nautica/).
+  - Su Android (Chrome): ⋮ → **Installa app**.
+  - Su iPhone (Safari): Condividi → **Aggiungi alla schermata Home**.
 
-- **Android (Chrome):** ⋮ → **Installa app**
-- **iPhone (Safari):** Condividi → **Aggiungi alla schermata Home**
+## 2. Primo avvio
 
-Da quel momento si apre dall'icona, a schermo intero, come una normale app.
+1. Dopo la schermata iniziale compare **"Prima di iniziare"**, il riepilogo delle condizioni d'uso e della privacy. Spunta **Ho letto e accetto** e tocca **Accetto e continuo**.
+2. Quando il telefono chiede la posizione, rispondi **Consenti**. Il pulsante **GPS** diventa:
+   - verde con un buon segnale;
+   - giallo mentre cerca;
+   - grigio se è spento.
 
-## 2. Consenti la posizione
+## 3. Imposta la tua barca
 
-Al primo avvio il telefono chiede il permesso di usare la posizione: rispondi **Consenti**. Il pulsante **GPS** a destra diventa:
-- **verde** quando la posizione è buona;
-- **giallo** mentre cerca il segnale;
-- **grigio** quando il GPS è spento (toccalo per accenderlo).
+Da **Menu → Check-list** compila la **scheda della barca**:
+- marchio e modello;
+- motore;
+- numero di motori, potenza, lunghezza e pescaggio.
 
-## 3. Prepara la carta per quando non c'è rete
+L'elenco compare toccando la casella e si restringe mentre scrivi. Dal modello del motore l'app propone la potenza e il tipo (fuoribordo, entrobordo, entrofuoribordo).
 
-Con la connessione attiva, scorri la carta sulla zona dove andrai e ingrandisci a vari livelli di zoom. Le parti viste restano salvate sul telefono e funzionano anche in mare senza campo.
+Questi dati passano da soli in **Barca → Barca e patente**, dove scegli anche la **patente**. Oltre 40,8 CV la patente è obbligatoria e l'app la imposta da sola. Vedi [[Barca e account]].
 
-## 4. Imposta la rotta
+## 4. Prepara l'uso senza rete
 
-1. Tocca la scheda **Rotta**.
-2. **Partenza**: tocca **Posizione GPS** per partire da dove sei, oppure **Sulla carta** e tocca il punto.
-3. **Destinazione**: tocca **Sulla carta** e scegli il punto. In alternativa, scrivi il nome di un porto o di un luogo nella barra di ricerca in alto.
-4. Dopo qualche secondo la rotta **via acqua** compare sulla carta da sola.
+Con il Wi-Fi apri **Carta → Dati per l'uso senza rete** e scarica il pacchetto:
+- **dati nautici e profondità** (circa 90 MB);
+- **solo dati nautici** (circa 17 MB).
 
-Controllala con la vista satellite (scheda **Carta** → **Satellite**). Per farla passare da un'altra parte, aggiungi una tappa: vedi [[Rotte]].
+Poi scorri la carta sulla zona dove andrai a vari livelli di zoom: anche la carta vista resta in memoria.
 
-## 5. Parti
+## 5. Imposta la rotta
 
-Tocca **Avvia navigazione**. La carta segue la barca e in alto vedi velocità, rotta, distanza e orario di arrivo. All'arrivo a ogni punto l'app passa da sola al successivo e ti avvisa con un suono.
+1. Scheda **Rotta**.
+2. **Partenza**: **Posizione GPS** o **Sulla carta**.
+3. **Destinazione**: **Sulla carta**, oppure cerca un porto, un luogo o delle coordinate nella casella **Cerca**.
+4. La rotta via acqua compare da sola. Se vuoi passare da un'altra parte, aggiungi una **tappa**: vedi [[Rotte]].
 
-Vuoi provare prima di uscire? Tocca **Simula**: una barca virtuale percorre la rotta a velocità accelerata.
+## 6. Parti
 
-## Consigli utili
+Tocca **Avvia navigazione**. In alto vedi velocità, direzione, distanza e arrivo; tutti gli altri dati sono nella scheda **Bordo**. A ogni punto raggiunto l'app passa al successivo e avvisa con un suono.
 
-- **Il pannello copre la carta?** Trascinalo verso il basso, oppure tocca la carta.
-- **Hai spostato la carta e hai perso la barca?** Tocca **SEGUI**.
-- **Di notte** tocca **NOTTE**: tutto diventa rosso e non ti abbaglia.
-- **Tieni premuto sulla carta** per un menu rapido: partenza, tappa, destinazione o secca in quel punto.
-- **Tieni lo schermo acceso e il telefono in carica** durante la navigazione: vedi [[Allarmi e sicurezza]].
+Vuoi provare prima? **Simula** fa percorrere la rotta a una barca virtuale.
+
+## Consigli
+
+- **Il pannello copre la carta?** Trascinalo verso il basso o tocca la carta.
+- **Hai perso la barca?** Tocca **Segui**.
+- **Di sera e di notte** usa il tema **Sera** o **Notte**: la luce rossa non abbaglia.
+- **Tieni premuto sulla carta** per il menu rapido: partenza, tappa, destinazione, secca, punto.
+- In navigazione **tieni lo schermo acceso e il telefono in carica**: vedi [[Allarmi e sicurezza]].

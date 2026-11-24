@@ -1,66 +1,61 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>Allarmi e sicurezza</h1>
-<h2>Uomo a mare (MOB)</h2>
-<p>Se una persona cade in acqua, <strong>tocca subito il pulsante rosso MOB</strong> a destra.</p>
-<ul>
-<li>L'app segna il punto in cui ti trovi e suona un allarme continuo.</li>
-<li>In alto compaiono <strong>direzione</strong> (MOB) e <strong>distanza</strong> per tornare al punto. Sulla carta il punto è un cerchio rosso con scritto MOB.</li>
-<li>Per annullare, tocca <strong>MOB</strong> due volte di seguito.</li>
-</ul>
-<blockquote>
-<p>⚠️ Il punto viene segnato sulla posizione GPS. Se il GPS non ha ancora una posizione, viene segnato al centro della carta: controlla che il pulsante GPS sia verde.</p>
-</blockquote>
-<p>Il MOB non sostituisce le manovre di recupero, il lancio del salvagente e la chiamata di soccorso: in Italia <strong>1530</strong> (Guardia Costiera) o <strong>canale 16 VHF</strong>.</p>
-<h2>Allarme ancora</h2>
-<ol>
-<li>Una volta ancorato, apri <strong>Avvisi</strong>.</li>
-<li>Imposta il <strong>Raggio di deriva</strong> (40 m all'inizio). Tieni conto della lunghezza della catena e del brandeggio della barca.</li>
-<li>Tocca <strong>Getta ancora qui</strong>.</li>
-</ol>
-<p>Se la barca esce dal cerchio giallo, scatta l'allarme <strong>"Ancora che borda"</strong>. Per spegnerlo tocca <strong>Ritira ancora</strong>.</p>
-<h2>Secche e ostacoli</h2>
-<p>Puoi segnare a mano secche, scogli, relitti e altri ostacoli che conosci:</p>
-<ol>
-<li>Apri <strong>Avvisi</strong>, scegli il tipo e tocca <strong>Segna sulla carta</strong>.</li>
-<li>Tocca il punto sulla carta. In alternativa, tieni premuto sulla carta e scegli <strong>Segna secca / ostacolo</strong>.</li>
-</ol>
-<p>Attorno all'ostacolo compare un cerchio rosso, il <strong>raggio di sicurezza</strong> (300 m all'inizio, modificabile in <strong>Avvisi</strong> prima di segnarlo). L'app ti avvisa:</p>
-<ul>
-<li><strong>in giallo</strong> se la tua prua ci arriva entro 5 minuti;</li>
-<li><strong>in rosso</strong> se sei dentro il cerchio;</li>
-<li>se la rotta ci passa vicino, già quando la prepari.</li>
-</ul>
-<p>Per eliminare un ostacolo, toccalo sulla carta e scegli <strong>Elimina</strong>, oppure usa <strong>✕</strong> nell'elenco in <strong>Avvisi</strong>.</p>
-<h2>Gli allarmi</h2>
+# Allarmi e sicurezza
 
-Allarme | Quando scatta | Impostazione in Avvisi
--- | -- | --
-Fuori rotta | Ti allontani dalla rotta più della soglia | Fuori rotta (XTE), 0,1 nm all'inizio
-Punto raggiunto | Arrivi vicino a una tappa o alla destinazione | Raggio di arrivo, 80 m all'inizio
-Velocità | Superi la velocità massima | Spento all'inizio (0)
-Raffiche | Il meteo prevede raffiche sopra la soglia | 25 nodi all'inizio
-Secca | Vedi sopra | Raggio di sicurezza ostacoli
-Ancora | Vedi sopra | Raggio di deriva
-GPS assente | Nessuna posizione da più di 12 secondi | Sempre attivo
+## Uomo a mare (MOB)
 
+Se una persona cade in acqua, tocca subito il pulsante rosso **MOB**.
+- L'app segna il punto e suona un allarme continuo.
+- In alto compaiono direzione e distanza per tornare al punto; sulla carta c'è un cerchio rosso con scritto MOB.
+- Per annullare, tocca MOB due volte di seguito.
 
-<ul>
-<li><strong>Gialli</strong>: avvisi. Suonano una volta.</li>
-<li><strong>Rossi</strong>: pericoli. Suonano e vibrano finché la situazione non si risolve.</li>
-<li><strong>✕</strong> sull'allarme lo zittisce per 1 minuto.</li>
-<li>Il pulsante <strong>AUDIO</strong> / <strong>MUTO</strong> a destra accende e spegne i suoni.</li>
-</ul>
-<h2>Limiti da conoscere</h2>
-<ul>
-<li><strong>Schermo spento</strong>: il telefono può sospendere GPS e allarmi quando lo schermo si spegne o apri un'altra app. Durante la navigazione e all'ancora <strong>tieni lo schermo acceso e il telefono in carica</strong>.</li>
-<li><strong>Profondità</strong>: l'app non conosce i fondali. La rotta automatica può passare sopra zone basse e lo strato <strong>Profondità</strong> è solo indicativo, con maglie di circa 100 m.</li>
-<li><strong>Secche</strong>: l'app avvisa solo per quelle che hai segnato tu.</li>
-<li><strong>Rete</strong>: senza connessione restano disponibili la carta già vista, il GPS, la rotta e gli allarmi. Non funzionano il calcolo di nuove rotte, la ricerca dei luoghi e il meteo.</li>
-<li><strong>Precisione</strong>: il GPS del telefono sbaglia di qualche metro, di più vicino a costruzioni alte o con cielo coperto.</li>
-</ul>
-<blockquote>
-<p>Rotta Nautica è un <strong>ausilio alla navigazione</strong>. Porta sempre a bordo le carte nautiche ufficiali, controlla i bollettini meteo e segui i segnalamenti in acqua.</p>
-</blockquote></body></html><!--EndFragment-->
-</body>
-</html>
+⚠️ Il punto viene segnato sulla posizione GPS: controlla che il pulsante GPS sia verde. Il MOB non sostituisce le manovre di recupero, il salvagente e la chiamata di soccorso: **1530** (Guardia Costiera) o **canale 16 VHF**.
+
+## Allarme ancora
+
+Nella scheda **Bordo → Allarme ancora**:
+1. Imposta il **raggio di deriva**, tenendo conto della lunghezza della catena e del brandeggio.
+2. Tocca **Getta ancora qui**.
+
+Se la barca esce dal cerchio giallo scatta l'allarme. Per spegnerlo tocca **Ritira ancora**.
+
+## Secche e ostacoli
+
+Nella scheda **Bordo → Secche e ostacoli** scegli il tipo (secca, scoglio, relitto, ostacolo) e tocca **Segna sulla carta**. In alternativa, tieni premuto sulla carta.
+
+Intorno all'ostacolo compare il raggio di sicurezza. L'app ti avvisa:
+- in giallo se la prua ci arriva entro 5 minuti;
+- in rosso se sei dentro il raggio;
+- già quando prepari la rotta, se la rotta ci passa vicino.
+
+## Le soglie degli allarmi
+
+Si impostano in **Bordo → Soglie di allarme**:
+
+| Allarme | Quando scatta |
+|---|---|
+| Fuori rotta | Ti allontani dalla rotta più della soglia |
+| Punto raggiunto | Arrivi vicino a una tappa o alla destinazione |
+| Velocità massima | Superi la velocità impostata (0 = spento) |
+| Raffica di vento | Il meteo prevede raffiche oltre la soglia (0 = spento) |
+| Ostacoli | Ti avvicini a una secca segnata |
+| Distanza minima dalla costa | Ti avvicini alla riva più della distanza impostata (0 = spento) |
+| GPS assente | Nessuna posizione per più di qualche secondo |
+
+- **Gialli**: avvisi, suonano una volta.
+- **Rossi**: pericoli, suonano e vibrano finché la situazione non si risolve.
+- ✕ sull'allarme lo zittisce per un minuto. Il pulsante **Audio** accende e spegne i suoni.
+
+## Patente e distanza dalla costa
+
+La rotta resta entro la distanza dalla costa consentita dalla tua patente e dal mezzo (D.Lgs. 171/2005):
+- **senza patente**: entro 6 miglia;
+- **patente entro 12 miglia**: entro 12;
+- **patente senza limiti**: nessun limite.
+
+Oltre **40,8 CV (30 kW)** in totale, e sempre con la moto d'acqua, la patente è obbligatoria: l'app la imposta da sola. Vedi [[Barca e account]].
+
+## Limiti da conoscere
+
+- **Schermo spento:** il telefono può sospendere GPS e allarmi. In navigazione e all'ancora tieni lo schermo acceso e il telefono in carica.
+- **Dati:** canali, segnali, profondità, zone di pesca e marine vengono da dati pubblici e di volontari. Possono essere incompleti o non aggiornati: segui i segnalamenti in acqua, le ordinanze e gli avvisi ai naviganti.
+- **Profondità:** i dati EMODnet sono una media su celle di circa 115 m e non vanno usati per i canali.
+- **Senza rete:** funzionano GPS, carta vista o scaricata, rotte, calcolo con i dati scaricati e allarmi. Non funzionano meteo, ricerca dei luoghi, AIS e community.

@@ -2,54 +2,63 @@
 
 ### L'app non mostra le novità dell'ultima versione
 
-Il telefono sta usando la versione salvata. Chiudi l'app del tutto e riaprila, anche due volte. Se non basta, su Android apri Chrome → ⋮ → **Impostazioni** → **Impostazioni sito** → **Tutti i siti** → `capofusnez.github.io` → **Cancella dati**, poi riapri l'app. In questo modo si cancellano anche rotte e secche salvate: prima esporta in GPX quelle che ti servono.
+- **APK:** scarica l'ultima versione dalle [release](https://github.com/capofusnez/rotta-nautica/releases/latest) e installala sopra quella che hai.
+- **Sito o app installata dal browser:** chiudi l'app del tutto e riaprila, anche due volte.
 
 ### Il GPS non parte o il pulsante resta grigio
 
-- Controlla che la **posizione** del telefono sia attiva.
-- Controlla che il permesso di posizione per il sito o per l'app sia **Consentito**: Impostazioni del telefono → App → Chrome → Autorizzazioni → Posizione.
+- Controlla che la **posizione** del telefono sia attiva e che il permesso per l'app o per il browser sia **Consentito**.
 - Tocca il pulsante **GPS** per riaccenderlo.
 - Il primo segnale può richiedere un minuto, soprattutto al chiuso.
 
-### Il pulsante GPS è giallo
+### La rotta non si calcola ("nessun passaggio nei canali")
 
-Il telefono sta cercando il segnale. Spostati all'aperto e lontano da tettoie e strutture metalliche.
+In quel tratto i dati non hanno briccole o c'è una zona vietata. I due **cerchi rossi** sulla carta mostrano dove: aggiungi una **tappa** dove sai che si passa. Vedi [[Rotte]].
 
-### La rotta passa sopra la terra
-
-Il calcolo via acqua non è riuscito e la rotta è rimasta in linea retta. Sotto Partenza e Destinazione trovi il motivo. Di solito manca la connessione o la distanza è troppo lunga: aggiungi una tappa intermedia e tocca **Ricalcola via acqua**. Vedi [[Rotte]].
+Se succede sempre nello stesso posto, mandaci uno screenshot: spesso si risolve correggendo i dati.
 
 ### La rotta va per mare ma io voglio passare dai canali (o viceversa)
 
-Aggiungi una **tappa** lungo il percorso che vuoi seguire. Vedi la pagina [[Rotte]], alla voce «Scegliere il passaggio con le tappe».
+Aggiungi una **tappa** lungo il percorso che vuoi. Vedi [[Rotte]].
 
-### La rotta passa fuori dalle bricole
+### Non trovo la distanza dalla costa
 
-La carta non distingue i canali dalle zone basse della laguna. Aggiungi delle tappe dentro il canale, all'altezza delle curve, così la rotta lo segue. Controlla sempre con la vista satellite.
+È nella scheda **Bordo**, la terza casella dopo velocità e direzione. Con il GPS spento è calcolata dal centro della carta.
+
+### L'elenco di marchi e modelli non scorre o non compare
+
+Aggiorna all'ultima versione: l'elenco compare sotto la casella, si scorre con il dito e la voce si sceglie con un tocco. Se il modello non c'è, scrivilo a mano.
+
+### Perché non posso scegliere "Nessuna patente"?
+
+Con più di 40,8 CV in totale, o con la moto d'acqua, la patente nautica è obbligatoria per legge. Vedi [[Barca e account]].
+
+### Ho segnalato un relitto o un punto ma gli altri non lo vedono
+
+Deve prima approvarlo un **moderatore**. Tu lo vedi subito tra i tuoi punti. Per condividere serve l'accesso con Google. Vedi [[Community e moderazione]].
 
 ### La carta è grigia senza rete
 
-Quella zona non era mai stata vista con la connessione. Prima di partire, scorri la carta sulla zona di navigazione a vari livelli di zoom.
+Quella zona non è in memoria. Prima di partire scarica il pacchetto in **Carta → Dati per l'uso senza rete** e scorri la carta sulla zona di navigazione.
 
 ### Gli allarmi non suonano
 
-- Controlla che il pulsante a destra dica **AUDIO** e non **MUTO**.
-- Controlla il volume del telefono e la modalità silenziosa.
-- Dopo aver aperto l'app, tocca lo schermo almeno una volta: alcuni telefoni non permettono suoni finché non tocchi la pagina.
+- Controlla il pulsante **Audio**, il volume e la modalità silenziosa.
+- Dopo aver aperto l'app tocca lo schermo almeno una volta: alcuni telefoni non permettono suoni prima.
 - Tieni lo schermo acceso: vedi [[Allarmi e sicurezza]].
 
 ### La velocità oscilla da ferma
 
-Il GPS del telefono sbaglia di qualche metro, e questo appare come un piccolo movimento. Sotto 0,2 nodi l'app mostra 0. In porto, tra edifici o barche alte, l'errore aumenta.
-
-### Come passo una rotta a un amico?
-
-Nella scheda **Rotta** tocca **Esporta GPX** e manda il file. L'amico lo apre con **Importa GPX**.
+Il GPS del telefono sbaglia di qualche metro. Sotto 0,2 nodi l'app mostra 0.
 
 ### Dove sono salvati i miei dati?
 
-Solo sul tuo telefono, dentro il browser. Rotte, secche e traccia non vengono inviate a nessuno. Cambiando telefono o cancellando i dati del sito vanno persi: esporta in GPX le rotte importanti.
+- **Solo sul telefono:** impostazioni, rotte, check-list e traccia.
+- **Anche sull'account Google, se hai fatto l'accesso:** i tuoi punti.
+- **Pubblici, con il tuo nome se lo scegli:** recensioni e contenuti condivisi con la community.
+
+Dettagli nell'[informativa privacy](https://capofusnez.github.io/rotta-nautica/privacy.html).
 
 ### Ho trovato un problema
 
-Aprilo nella sezione **Issues** del repository e allega uno screenshot. Per un problema sulla rotta automatica, mostra partenza e destinazione sulla carta.
+Aprilo nella sezione **Issues** del repository oppure scrivi a capofusnez@gmail.com, con uno screenshot.
